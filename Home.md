@@ -5,7 +5,7 @@ Welcome to the DarkEggKit wiki!
 
 > 中文
 
-### [Common](./Common_cn.md)
+### [Common](Common_cn)
 
 ### [PopupMessage](./PopupMessage_cn.md)
 
