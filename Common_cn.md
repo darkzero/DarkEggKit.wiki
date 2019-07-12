@@ -78,6 +78,8 @@ UIImage.imageWithGradient(colors: CGColor...)
 
 #### Debug
 
+只会在编译开关 DEBUG 打开的时候输出
+
 ```Swift
 Logger.debug("{message}")
 ```
