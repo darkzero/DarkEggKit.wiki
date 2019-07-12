@@ -1,10 +1,10 @@
-# PopupMessage
+# DarkEggKit/PopupMessage
 
-> 简易的弹出消息
-> 使用KVO，只要调用show方法将消息压入序列中，即会自动按顺序显示
-> UIViewController+PopupMessage.swift 中
-> 用 ```DarkEggPopupMessageProtocol``` 接口定义了三个默认的显示方法
-> 只要UIViewController继承这个方法，即可直接调用
+> **简易的弹出消息**  
+> 使用KVO，只要调用show方法将消息压入序列中，即会自动按顺序显示  
+> *UIViewController+PopupMessage.swift* 中  
+> 用 ```DarkEggPopupMessageProtocol``` 接口定义了三个默认的显示方法  
+> 只要UIViewController继承这个方法，即可直接调用下面三个方法
 
   ```Swift
   func showPopupInfo(_ message: String, callback: (()->Void)?)
@@ -19,7 +19,7 @@
 ### 安装
 
  ```Shell
- pod 'DarkEggKit/PopupMessageView'
+ pod 'DarkEggKit/PopupMessage'
  ```
 
 ### 导入
