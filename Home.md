@@ -5,15 +5,15 @@ Welcome to the DarkEggKit wiki!
 
 > 中文
 
-### [Common](./cn/Common.md)
+### [Common](./Common_cn.md)
 
-### [PopupMessage](./cn/PopupMessage.md)
+### [PopupMessage](./PopupMessage_cn.md)
 
-### [SideMenu](./cn/SideMenu.md)
+### [SideMenu](./SideMenu_cn.md)
 
-### [PaddingLabel](./cn/PaddingLabel.md)
+### [PaddingLabel](./PaddingLabel_cn.md)
 
-### [AniImageView](./cn/AniImageView.md)
+### [AniImageView](./AniImageView_cn.md)
 
 > English
 
