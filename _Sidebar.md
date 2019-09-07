@@ -12,7 +12,7 @@
 
 ### [PaddingLabel](PaddingLabel_cn)
 
-### [AniImageView](AniImageView_cn)
+### [AnimatedImageView](AnimatedImageView_cn)
 
 ---
 
@@ -26,4 +26,4 @@
 
 ### [PaddingLabel](PaddingLabel_en) *TODO*
 
-### [AniImageView](AniImageView_en) *TODO*
+### [AnimatedImageView](AnimatedImageView_en) *TODO*
