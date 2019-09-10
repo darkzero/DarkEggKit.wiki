@@ -4,16 +4,26 @@
 
 ## 中文
 
-### [Common](Common_cn)
+### 通用组件 : [Common](Common_cn)
 
-### [PopupMessage](PopupMessage_cn)
+### 消息框 : [PopupMessage](PopupMessage_cn)
 
-### [SideMenu](SideMenu_cn)
+### 侧边菜单 : [SideMenu](SideMenu_cn)
 
-### [PaddingLabel](PaddingLabel_cn)
+### 四边填充Label : [PaddingLabel](PaddingLabel_cn)
 
-### [AnimatedImageView](AnimatedImageView_cn)
+### 动画显示用ImageView : [AnimatedImageView](AnimatedImageView_cn)
 
 ---
 
-## English
+## English (*TODO*)
+
+### [Common](Common_en)
+
+### [PopupMessage](PopupMessage_en)
+
+### [SideMenu](SideMenu_en)
+
+### [PaddingLabel](PaddingLabel_en)
+
+### [AnimatedImageView](AnimatedImageView_en)
