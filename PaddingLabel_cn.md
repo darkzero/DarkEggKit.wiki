@@ -25,9 +25,12 @@ import DarkEggKit
 
 > 一共6个属性，都可以在Storyboard里直接设施
 
-* paddingTop : 上部填充宽度 Float
-* paddingLeft : 左侧填充宽度 Float
-* paddingBottom : 底部填充宽度 Float
-* paddingRight : 右侧填充宽度 Float
-* underLineWidth : 底部线宽度 Float
-* underLineColor : 底部线颜色 Color
+属性名 | 说明 | 类型
+-|-|-
+paddingTop      | 上部填充宽度  | Float
+paddingLeft     | 左侧填充宽度  | Float
+paddingBottom   | 底部填充宽度  | Float
+paddingRight    | 右侧填充宽度  | Float
+underLineWidth  | 底部线宽度    | Float
+underLineColor  | 底部线颜色    | Color
+
