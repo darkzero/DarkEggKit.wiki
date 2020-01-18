@@ -33,4 +33,3 @@ paddingBottom   | 底部填充宽度  | Float
 paddingRight    | 右侧填充宽度  | Float
 underLineWidth  | 底部线宽度    | Float
 underLineColor  | 底部线颜色    | Color
-

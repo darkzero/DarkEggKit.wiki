@@ -49,7 +49,7 @@ aniImgView.delegate = self
 // 在动画每一次循环结束时调用
 // 非必须
 func animatedImageView(_ imageView: AnimatedImageView, didPlayAnimationLoops count: UInt)
-// 在所有重复次数播放完成的最后调用一次（如果是无线循环择不会被调用
+// 在所有重复次数播放完成的最后调用一次（如果是无限循环 .infinite，则不会被调用
 // 非必须
 func animatedImageView(_ imageView: AnimatedImageView, didFinishAnimating: Void)
 ```
