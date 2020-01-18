@@ -14,6 +14,8 @@
 
 ### [AnimatedImageView](AnimatedImageView_cn)
 
+### [DoughnutChart](DoughnutChart_cn)
+
 ---
 
 ## English
@@ -27,3 +29,5 @@
 ### [PaddingLabel](PaddingLabel_en) *TODO*
 
 ### [AnimatedImageView](AnimatedImageView_en) *TODO*
+
+### [DoughnutChart](DoughnutChart_en) *TODO*
