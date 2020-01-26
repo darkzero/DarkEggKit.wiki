@@ -23,7 +23,7 @@ import DarkEggKit
 ### 在Storyboard里放置UIView，然后把Class改成```DoughnutChart```
 
 * 有两个属性
-> inner: 内圈直径（设为0则变成饼图
+> inner: 内圈直径（设为0则变成饼图  
 > outer: 外圈直径
 
 ```Swift
@@ -50,8 +50,7 @@ self.dountChart.showChart(animated: true, duration: 1.0)
 
 ### 一些说明
 
-> 若DoughnutChartData.arcs的value合计大于设定的maxValue，
-> 则```maxValue```会被设置为这个合计值，此时这个环形图（或饼图）一定会被填满
-
-> 若DoughnutChartData.arcs的value合计小于等于设定的maxValue，
+> 若DoughnutChartData.arcs的value合计大于设定的maxValue，  
+> 则```maxValue```会被设置为这个合计值，此时这个环形图（或饼图）一定会被填满  
+> 若DoughnutChartData.arcs的value合计小于等于设定的maxValue，  
 > 则```maxValue```会保持为初始设定的值，此时这个环形图（或饼图）会有一个缺口

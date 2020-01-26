@@ -16,6 +16,8 @@
 
 ### [DoughnutChart](DoughnutChart_cn)
 
+### [BarChart](BarChart_cn)
+
 ---
 
 ## English

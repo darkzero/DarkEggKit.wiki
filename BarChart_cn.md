@@ -24,15 +24,15 @@ import DarkEggKit
 
 * 有三个属性可在storyboard编辑器里设定
 
-> direction: 方向(0: 水平, 1: 竖直)
-> padding: 各个数据条之间的间距
+> direction: 方向(0: 水平, 1: 竖直)  
+> padding: 各个数据条之间的间距  
 > barWidth: 数据条宽度
 
 * 动画Type
 
-> animationType
->> .sequence: 数据条显示动画按顺序开始(上 → 下 / 左 → 右)
->> .meantime: 数据条显示动画同时开始
+> animationType  
+>> .sequence: 数据条显示动画按顺序开始(上 → 下 / 左 → 右)  
+>> .meantime: 数据条显示动画同时开始  
 
 ```Swift
 @IBOutlet var barChart: BarChart!

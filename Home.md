@@ -16,7 +16,7 @@
 
 ### 环形图（甜甜圈图） : [DoughnutChart](DoughnutChart_cn)
 
-### 条形图（棒状图） : [BarChart](BarChart_cn)
+### 条形图（条状图） : [BarChart](BarChart_cn)
 
 ---
 
