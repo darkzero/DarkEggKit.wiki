@@ -14,6 +14,10 @@
 
 ### 动画显示用ImageView : [AnimatedImageView](AnimatedImageView_cn)
 
+### 环形图（甜甜圈图） : [DoughnutChart](DoughnutChart_cn)
+
+### 条形图（棒状图） : [BarChart](BarChart_cn)
+
 ---
 
 ## English (*TODO*)
@@ -27,3 +31,7 @@
 ### [PaddingLabel](PaddingLabel_en)
 
 ### [AnimatedImageView](AnimatedImageView_en)
+
+### [DoughnutChart](DoughnutChart_cn)
+
+### [BarChart](BarChart_cn)
