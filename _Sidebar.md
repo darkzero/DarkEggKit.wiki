@@ -33,3 +33,5 @@
 ### [AnimatedImageView](AnimatedImageView_en) *TODO*
 
 ### [DoughnutChart](DoughnutChart_en) *TODO*
+
+### [BarChart](BarChart_en) *TODO*

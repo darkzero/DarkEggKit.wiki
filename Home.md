@@ -34,4 +34,4 @@
 
 ### [DoughnutChart](DoughnutChart_cn)
 
-### [BarChart](BarChart_cn)
+### [BarChart](BarChart_en)

@@ -22,9 +22,12 @@ import DarkEggKit
 
 ### 在Storyboard里放置UIView，然后把Class改成```DoughnutChart```
 
-* 有两个属性
-> inner: 内圈直径（设为0则变成饼图  
-> outer: 外圈直径
+* 有~~两~~一个属性
+
+> ~~inner: 内圈直径（设为0则变成饼图~~  
+> ~~outer: 外圈直径~~  
+> lineWidth: 线宽  
+> 0.5.4之后饼图的尺寸由AutoLayout决定
 
 ```Swift
 @IBOutlet var dountChart: DoughnutChart!
